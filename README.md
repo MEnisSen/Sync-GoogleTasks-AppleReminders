@@ -31,7 +31,7 @@ git clone https://github.com/MEnisSen/Sync-GoogleTasks-AppleReminders.git
 ```
 
 ```bash
-cd FOLDER
+cd Sync-GoogleTasks-AppleReminders
 python3 -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
