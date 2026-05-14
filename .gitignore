@@ -1,0 +1,10 @@
+venv/
+env/
+__pycache__/
+
+credentials.json
+token.json
+
+sync_state.db
+
+.DS_Store
